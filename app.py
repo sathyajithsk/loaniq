@@ -3293,15 +3293,15 @@ with st.expander("Owner Lead Vault & System Diagnostics"):
         leads_df = st.session_state.get("leads_df", pd.DataFrame())
         st.metric("Total Leads Generated", int(len(leads_df)) if isinstance(leads_df, pd.DataFrame) else 0)
         if isinstance(leads_df, pd.DataFrame) and not leads_df.empty:
-          try:
-            st.dataframe(leads_df, use_container_width=True, hide_index=True)
-          except Exception:
+            try:
+                st.dataframe(leads_df, use_container_width=True, hide_index=True)
+            except Exception:
                 safe_leads_df = leads_df.copy()
                 for col in safe_leads_df.columns:
                     safe_leads_df[col] = safe_leads_df[col].fillna("").astype(str)
                 st.dataframe(safe_leads_df, use_container_width=True, hide_index=True)
-                buf = BytesIO()
-                with pd.ExcelWriter(buf, engine="openpyxl") as writer:
+            buf = BytesIO()
+            with pd.ExcelWriter(buf, engine="openpyxl") as writer:
                 leads_df.to_excel(writer, sheet_name="Leads", index=False)
             st.download_button(
                 label="Export Lead Database (.xlsx)",
