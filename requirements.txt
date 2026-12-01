@@ -5,3 +5,4 @@ pymupdf
 reportlab
 gspread
 google-auth
+pypdf
