@@ -1,0 +1,44 @@
+=======================================================
+       BALANCECHECK - INDIAN BANK AUDIT
+=======================================================
+
+1. DATA EXTRACTION
+----------------------------------------
+Accepted transactions : 599
+Rejected transactions : 0
+
+2. STATEMENT PERIOD
+----------------------------------------
+First transaction : 2026-06-27
+Last transaction  : 2026-11-26
+
+3. FINANCIAL SUMMARY
+----------------------------------------
+Inferred opening balance : INR 13844.68
+Total debit              : INR 213322.91
+Total credit             : INR 199723.00
+Calculated closing       : INR 244.77
+Last reported balance    : INR 244.77
+
+4. DATA INTEGRITY
+----------------------------------------
+Running balance issues : 0
+Date sequence errors   : 0
+Possible duplicate rows: 0
+Other validation issues: 0
+
+5. AUDIT ISSUES
+----------------------------------------
+No extraction or financial validation issues found.
+
+6. VALIDATION STATUS
+----------------------------------------
+PASS - No detected extraction or balance errors.
+
+NOTE: Opening balance is inferred from the first transaction.
+It must be compared with the actual statement opening balance.
+Possible duplicate rows are indicators, not proof of fraud.
+
+=======================================================
+              AUDIT COMPLETED
+=======================================================

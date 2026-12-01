@@ -1,0 +1,73 @@
+==========================================================
+        BALANCECHECK - TRANSACTION INTELLIGENCE
+==========================================================
+
+1. TRANSACTION OVERVIEW
+---------------------------------------------
+Total transactions : 599
+Debit transactions : 484
+Credit transactions: 115
+Total debit        : INR 213322.91
+Total credit       : INR 199723.00
+Net cash flow      : INR -13599.91
+
+2. PURPOSE-WISE ANALYSIS
+---------------------------------------------
+BANK_CHARGES: Count=18 | Debit=INR 4611.20 | Credit=INR 0.00
+CASH_DEPOSIT: Count=1 | Debit=INR 0.00 | Credit=INR 10000.00
+CASH_WITHDRAWAL: Count=7 | Debit=INR 28100.00 | Credit=INR 0.00
+FOOD: Count=18 | Debit=INR 1829.00 | Credit=INR 0.00
+FUEL: Count=13 | Debit=INR 5900.00 | Credit=INR 0.00
+GROCERIES: Count=61 | Debit=INR 9239.50 | Credit=INR 0.00
+HEALTHCARE: Count=9 | Debit=INR 13199.00 | Credit=INR 0.00
+INTEREST: Count=2 | Debit=INR 0.00 | Credit=INR 146.00
+OTHER_CREDIT: Count=107 | Debit=INR 0.00 | Credit=INR 120181.00
+OTHER_EXPENSE: Count=337 | Debit=INR 129806.11 | Credit=INR 0.00
+SHOPPING: Count=8 | Debit=INR 5525.10 | Credit=INR 0.00
+TRANSFER: Count=10 | Debit=INR 14810.00 | Credit=INR 69396.00
+TRAVEL: Count=3 | Debit=INR 150.00 | Credit=INR 0.00
+UTILITIES: Count=5 | Debit=INR 153.00 | Credit=INR 0.00
+
+3. PAYMENT CHANNEL ANALYSIS
+---------------------------------------------
+ATM: Count=7 | Debit=INR 28100.00 | Credit=INR 0.00
+NACH: Count=5 | Debit=INR 2962.00 | Credit=INR 45396.00
+NEFT: Count=1 | Debit=INR 0.00 | Credit=INR 24000.00
+OTHER: Count=21 | Debit=INR 17827.40 | Credit=INR 6946.00
+POS: Count=1 | Debit=INR 0.00 | Credit=INR 10000.00
+UPI: Count=564 | Debit=INR 164433.51 | Credit=INR 113381.00
+
+4. MONTHLY CASH FLOW
+---------------------------------------------
+2026-06 | Debit=INR 956.00 | Credit=INR 99.00 | Net=INR -857.00
+2026-07 | Debit=INR 28525.00 | Credit=INR 16453.00 | Net=INR -12072.00
+2026-08 | Debit=INR 28115.00 | Credit=INR 40449.00 | Net=INR 12334.00
+2026-09 | Debit=INR 33866.90 | Credit=INR 33396.00 | Net=INR -470.90
+2026-10 | Debit=INR 76028.10 | Credit=INR 75473.00 | Net=INR -555.10
+2026-11 | Debit=INR 45831.91 | Credit=INR 33853.00 | Net=INR -11978.91
+
+5. BALANCE METRICS
+---------------------------------------------
+Period: 2026-06-27 to 2026-11-26
+Average daily closing balance: INR 7796.373921568627450980392157
+2026-06 partial-period average: INR 13332.43
+2026-07 full-month MAB: INR 3763.196129032258064516129032
+2026-08 full-month MAB: INR 12298.71225806451612903225806
+2026-09 full-month MAB: INR 6075.483333333333333333333333
+2026-10 full-month MAB: INR 11654.31870967741935483870968
+2026-11 partial-period average: INR 3771.075
+
+6. CLASSIFICATION REVIEW
+---------------------------------------------
+OTHER_CREDIT: 107 transactions require further classification.
+OTHER_EXPENSE: 337 transactions require further classification.
+
+NOTE:
+Purpose categories are inferred from narration keywords.
+Unknown credits are not automatically treated as income.
+Merchant classifications require confirmation.
+This report is analytical, not a fraud determination.
+
+==========================================================
+          TRANSACTION INTELLIGENCE COMPLETED
+==========================================================
