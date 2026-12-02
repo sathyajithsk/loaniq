@@ -775,13 +775,13 @@ if "--test" not in sys.argv:
             background-size: 220% 220%;
             animation: ribbonWaveShift 5.5s ease-in-out infinite;
             border-radius: 16px;
-            padding: 0.55rem 1.25rem;
+            padding: 0.68rem 1.50rem;
             box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
             border: 2px solid #00E5B8;
             display: flex;
             align-items: center;
             justify-content: center;
-            min-height: 82px;
+            min-height: 92px;
         }
 
         .lq-ribbon-banner::before {
@@ -828,10 +828,12 @@ if "--test" not in sys.argv:
 
         .lq-logo-img {
             width: auto;
-            max-width: min(310px, 76vw);
-            height: auto;
-            max-height: 66px;
-            object-fit: contain;
+            max-width: min(520px, 90vw);
+            height:  auto;
+            max-height: 150px;
+            object-fit: cover;
+            transform: scale(1.22);
+            transform-origin: center center;
             display: block;
             margin: 0 auto;
             mix-blend-mode: multiply;
@@ -1558,7 +1560,7 @@ def _render_sticky_progress_and_mistakes(s: dict):
         if st.button("↻", key="progress_refresh_btn", help="Reset progress and form"):
             _reset_applicant_session()
             st.rerun()
-
+            
     if mistakes_html:
         st.markdown(mistakes_html, unsafe_allow_html=True)
 
@@ -2518,18 +2520,19 @@ if active_tab == "finance_iq":
     hard_locked = not bool(s.get("soft_completed"))
     soft_subtab, hard_subtab = st.tabs([
         "Soft Eligibility",
-        "🔒 Hard Eligibility (Complete Soft First)" if hard_locked else "Hard Eligibility",
+        "🔒 Hard Eligibility (Complete Soft Eligibility First)" if hard_locked else "Hard Eligibility",
     ])
 
     with soft_subtab:
         _render_sticky_progress_and_mistakes(s)
 
-        st.markdown("### Soft Eligibility — Initial Screening")
+        st.markdown("### Soft Eligibility")
         st.markdown(
             'All fields marked <span class="req-star">*</span> are mandatory to unlock your instant eligibility & Top 20 lender comparison.',
             unsafe_allow_html=True,
         )
-
+        def _sanitize_name_input():
+            st.session_state["in_s_name"] = _letters_only_text(st.session_state.get("in_s_name", ""), 25)
         c1, c2, c3 = st.columns(3)
         with c1:
             st.markdown('Name<span class="req-star">*</span>', unsafe_allow_html=True)
